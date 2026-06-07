@@ -1,4 +1,9 @@
 ## Hi there 👋
+I'm Bhumi
+My pronouns are she/they
+I am a graduate of Electrical Engineering (Bachelors of Technology)
+I am interested and enthusiastic to get into the field of Data Science, Machine Learning and Artificial Intelligence, and I'm currently pursuing admissions to Masters for the same!
+Welcome to my Github :D, hope you will find some interesting stuff here (eventually)
 
 <!--
 **terra-bytes/terra-bytes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
